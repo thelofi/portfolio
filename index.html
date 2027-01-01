@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGASH.M — Web Designer &amp; Video Editor</title>
+  <meta name="description" content="Portfolio of AGASH.M — crafting editorial web experiences, interactive interfaces, cinematic video edits, and motion design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Tactile 35mm film grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Custom cursor (desktop pointer only) -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-label"></span></div>
+
+  <!-- Minimal top progress line -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Persistent Studio Header -->
+  <header class="site-header" id="top">
+    <a href="#top" class="brand" data-cursor="Home">
+      <span class="brand-mark">A<span>·</span>M</span>
+      <span class="brand-name">AGASH.M</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#disciplines">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Book a Project</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="https://www.instagram.com/_.akaxx._____/" target="_blank" rel="noopener noreferrer" class="header-ig" aria-label="AGASH.M on Instagram (@_.akaxx._____)" data-cursor="Follow">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span class="mono ig-handle">@_.akaxx._____</span>
+      </a>
+
+      <div class="header-meta" aria-hidden="true">
+        <span class="status-dot"></span>
+        <span class="mono" id="live-timecode">00:00:00:00</span>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <a href="#work" class="mobile-link"><span>01</span>Selected Work</a>
+      <a href="#disciplines" class="mobile-link"><span>02</span>Services</a>
+      <a href="#process" class="mobile-link"><span>03</span>Process</a>
+      <a href="#about" class="mobile-link"><span>04</span>About</a>
+      <a href="#contact" class="mobile-link"><span>05</span>Contact</a>
+      <div class="mobile-menu-footer mono">
+        <a href="https://www.instagram.com/_.akaxx._____/" target="_blank" rel="noopener noreferrer">IG · @_.AKAXX._____ ↗</a>
+        <span>AVAILABLE FOR 2027</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-ambient" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow reveal">
+            <span class="rec-pill"><span class="rec-dot"></span>AVAILABLE FOR 2027</span>
+            <span class="mono muted">WEB DESIGN &nbsp;/&nbsp; VIDEO EDITING</span>
+          </div>
+
+          <h1 class="hero-title reveal delay-1">
+            <span class="title-row">Designing</span>
+            <span class="title-row"><em>digital</em> worlds</span>
+            <span class="title-row">&amp; cutting <em>cinema.</em></span>
+          </h1>
+
+          <p class="hero-lead reveal delay-2">
+            I’m <strong>AGASH.M</strong> — an independent web designer and video editor
+            blending typographic clarity, smooth interaction, and frame-accurate rhythm
+            for brands that refuse to look ordinary.
+          </p>
+
+          <div class="hero-actions reveal delay-3">
+            <a href="#work" class="btn btn-primary" data-cursor="Explore">
+              <span>Selected Work</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-ghost" id="openShowreelBtn" data-cursor="Play">
+              <span class="play-badge" aria-hidden="true">
+                <svg width="10" height="12" viewBox="0 0 10 12" fill="none">
+                  <path d="M1 1.5L9 6L1 10.5V1.5Z" fill="currentColor"/>
+                </svg>
+              </span>
+              <span>Watch Showreel</span>
+              <span class="mono duration-tag">01:48</span>
+            </button>
+          </div>
+
+          <div class="hero-stats reveal delay-4">
+            <div class="stat">
+              <span class="stat-val">40<span>+</span></span>
+              <span class="stat-label mono">Shipped Projects</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-val">24</span>
+              <span class="stat-label mono">FPS Precision</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat">
+              <span class="stat-val">4<span>+</span></span>
+              <span class="stat-label mono">Years Crafting</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Viewfinder-framed editorial portrait -->
+        <div class="hero-visual reveal delay-2">
+          <div class="viewfinder-card" id="heroTiltCard" data-cursor="Reel" role="button" tabindex="0" aria-label="Open AGASH.M showreel">
+            <span class="vf-corner vf-tl" aria-hidden="true"></span>
+            <span class="vf-corner vf-tr" aria-hidden="true"></span>
+            <span class="vf-corner vf-bl" aria-hidden="true"></span>
+            <span class="vf-corner vf-br" aria-hidden="true"></span>
+
+            <div class="vf-hud vf-hud-top mono">
+              <span><i class="rec-dot"></i>REC · 4K</span>
+              <span>24 FPS · 1/48</span>
+            </div>
+
+            <div class="vf-image-wrap">
+              <img src="assets/hero-portrait.jpg" alt="Editorial studio portrait of AGASH.M, web designer and video editor" class="vf-image" />
+              <div class="vf-vignette" aria-hidden="true"></div>
+            </div>
+
+            <div class="vf-hud vf-hud-bottom mono">
+              <span>AGASH.M — STUDIO</span>
+              <span>ISO 800 · F/1.4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll mono" aria-hidden="true">
+        <span>SCROLL TO EXPLORE</span>
+        <div class="scroll-line"><span></span></div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>WEB DESIGN</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Video Editing</span><span class="marquee-sep">✦</span>
+        <span>UI/UX SYSTEMS</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Color Grading</span><span class="marquee-sep">✦</span>
+        <span>INTERACTIVE MOTION</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Visual Storytelling</span><span class="marquee-sep">✦</span>
+        <span>WEB DESIGN</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Video Editing</span><span class="marquee-sep">✦</span>
+        <span>UI/UX SYSTEMS</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Color Grading</span><span class="marquee-sep">✦</span>
+        <span>INTERACTIVE MOTION</span><span class="marquee-sep">✦</span>
+        <span class="italic-serif">Visual Storytelling</span><span class="marquee-sep">✦</span>
+      </div>
+    </div>
+
+    <!-- SELECTED WORKS -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker mono">01 / SELECTED ARCHIVE</p>
+            <h2 class="section-title">Featured <em>works</em></h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by discipline">
+            <button class="filter-btn active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="mono count" id="countAll">05</span>
+            </button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="web">
+              Web Design <span class="mono count" id="countWeb">02</span>
+            </button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="video">
+              Video Editing <span class="mono count" id="countVideo">02</span>
+            </button>
+            <button class="filter-btn" role="tab" aria-selected="false" data-filter="motion">
+              Motion <span class="mono count" id="countMotion">01</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- Featured Wide Card -->
+          <article class="work-card work-card-featured reveal" data-category="video" data-project="midnight-tourer" tabindex="0" role="button" aria-label="View Midnight Tourer case study" data-cursor="Watch">
+            <div class="work-media">
+              <img src="assets/work-video-1.jpg" alt="Cinematic frame of a dark sports car on a wet coastal road at twilight" loading="lazy" />
+              <div class="media-overlay">
+                <span class="mono media-badge">COMMERCIAL CUT · 02:14</span>
+                <span class="media-action mono">VIEW CASE STUDY ↗</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-left">
+                <span class="mono work-index">01</span>
+                <div>
+                  <h3 class="work-title">Midnight Tourer</h3>
+                  <p class="work-sub">Automotive launch film — rhythmic editing &amp; teal-amber film grade.</p>
+                </div>
+              </div>
+              <div class="work-meta-right mono">
+                <span class="tag">Video Editing</span>
+                <span class="year">2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Web Card 1 -->
+          <article class="work-card reveal delay-1" data-category="web" data-project="kanso-atelier" tabindex="0" role="button" aria-label="View Kanso Atelier case study" data-cursor="Inspect">
+            <div class="work-media">
+              <img src="assets/work-web-1.jpg" alt="Laptop displaying a luxury architectural fashion website mockup" loading="lazy" />
+              <div class="media-overlay">
+                <span class="mono media-badge">UI/UX &amp; BUILD · RESPONSIVE</span>
+                <span class="media-action mono">VIEW CASE STUDY ↗</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-left">
+                <span class="mono work-index">02</span>
+                <div>
+                  <h3 class="work-title">Kanso Atelier</h3>
+                  <p class="work-sub">Editorial e-commerce flagship for a minimalist architectural apparel label.</p>
+                </div>
+              </div>
+              <div class="work-meta-right mono">
+                <span class="tag">Web Design</span>
+                <span class="year">2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Video Card 2 -->
+          <article class="work-card reveal delay-2" data-category="video" data-project="solstice-monolith" tabindex="0" role="button" aria-label="View Solstice Monolith case study" data-cursor="Watch">
+            <div class="work-media">
+              <img src="assets/work-video-2.jpg" alt="Minimalist concrete art gallery bathed in a golden tungsten light beam" loading="lazy" />
+              <div class="media-overlay">
+                <span class="mono media-badge">FASHION FILM · 01:32</span>
+                <span class="media-action mono">VIEW CASE STUDY ↗</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-left">
+                <span class="mono work-index">03</span>
+                <div>
+                  <h3 class="work-title">Solstice Monolith</h3>
+                  <p class="work-sub">High-fashion campaign film graded with Kodak 2383 print emulation.</p>
+                </div>
+              </div>
+              <div class="work-meta-right mono">
+                <span class="tag">Video Editing</span>
+                <span class="year">2026</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Web Card 2 -->
+          <article class="work-card reveal delay-1" data-category="web" data-project="nocturne-audio" tabindex="0" role="button" aria-label="View Nocturne Audio case study" data-cursor="Inspect">
+            <div class="work-media">
+              <img src="assets/work-web-2.jpg" alt="Studio display showcasing a dark-mode music label and creative agency website" loading="lazy" />
+              <div class="media-overlay">
+                <span class="mono media-badge">DIGITAL EXPERIENCE · DESIGN SYSTEM</span>
+                <span class="media-action mono">VIEW CASE STUDY ↗</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-left">
+                <span class="mono work-index">04</span>
+                <div>
+                  <h3 class="work-title">Nocturne Audio</h3>
+                  <p class="work-sub">Dark-mode creative studio &amp; label hub with bespoke kinetic typography.</p>
+                </div>
+              </div>
+              <div class="work-meta-right mono">
+                <span class="tag">Web Design</span>
+                <span class="year">2025</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Motion Card -->
+          <article class="work-card reveal delay-2" data-category="motion" data-project="amber-refraction" tabindex="0" role="button" aria-label="View Amber Refraction case study" data-cursor="Play">
+            <div class="work-media">
+              <img src="assets/work-motion-1.jpg" alt="Abstract 3D ribbed glass and obsidian chrome ribbons with warm amber refractions" loading="lazy" />
+              <div class="media-overlay">
+                <span class="mono media-badge">TITLE SEQUENCE · 00:54</span>
+                <span class="media-action mono">VIEW CASE STUDY ↗</span>
+              </div>
+            </div>
+            <div class="work-meta">
+              <div class="work-meta-left">
+                <span class="mono work-index">05</span>
+                <div>
+                  <h3 class="work-title">Amber Refraction</h3>
+                  <p class="work-sub">Opening title package &amp; refractive 3D motion identity for a design summit.</p>
+                </div>
+              </div>
+              <div class="work-meta-right mono">
+                <span class="tag">Motion</span>
+                <span class="year">2025</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCIPLINES / SERVICES -->
+    <section class="section disciplines-section" id="disciplines">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker mono">02 / CAPABILITIES</p>
+            <h2 class="section-title">Two crafts, <em>one vision.</em></h2>
+          </div>
+          <p class="section-intro">
+            Most studios split web and film into separate silos. I direct both so your site
+            moves with the pacing of cinema and your edits share the restraint of great design.
+          </p>
+        </div>
+
+        <div class="disciplines-grid">
+          <div class="discipline-card reveal">
+            <div class="discipline-top mono">
+              <span>DISCIPLINE 01</span>
+              <span>UI · UX · FRONTEND</span>
+            </div>
+            <h3 class="discipline-title">Web <em>Design</em></h3>
+            <p class="discipline-desc">
+              Bespoke marketing sites, creative portfolios, and brand flagships engineered with
+              razor-sharp typography, fluid micro-interactions, and responsive precision.
+            </p>
+            <ul class="deliverables-list">
+              <li><span>Art Direction &amp; Visual Systems</span><span class="mono">01</span></li>
+              <li><span>Interactive UI / UX Prototyping</span><span class="mono">02</span></li>
+              <li><span>Responsive Frontend &amp; Motion</span><span class="mono">03</span></li>
+              <li><span>Performance &amp; Launch Polish</span><span class="mono">04</span></li>
+            </ul>
+            <a href="#contact" class="discipline-link mono" data-select-service="Web Design">
+              START A WEB PROJECT <span>→</span>
+            </a>
+          </div>
+
+          <div class="discipline-card reveal delay-1">
+            <div class="discipline-top mono">
+              <span>DISCIPLINE 02</span>
+              <span>CUT · GRADE · MOTION</span>
+            </div>
+            <h3 class="discipline-title">Video <em>Editing</em></h3>
+            <p class="discipline-desc">
+              Story-driven commercial cuts, brand launch films, creator documentaries, and social
+              reels finished with theatrical color grading and crisp visual pacing.
+            </p>
+            <ul class="deliverables-list">
+              <li><span>Narrative &amp; Rhythmic Editing</span><span class="mono">01</span></li>
+              <li><span>DaVinci Resolve Color Grading</span><span class="mono">02</span></li>
+              <li><span>Title Design &amp; Kinetic Graphics</span><span class="mono">03</span></li>
+            </ul>
+            <a href="#contact" class="discipline-link mono" data-select-service="Video Editing">
+              START A FILM PROJECT <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE NLE TIMELINE PROCESS -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-kicker mono">03 / WORKFLOW</p>
+            <h2 class="section-title">The <em>edit</em> &amp; the build.</h2>
+          </div>
+          <p class="section-intro">
+            Every project follows an intentional four-act sequence. Click any clip on the
+            timeline below to move the playhead and inspect the stage.
+          </p>
+        </div>
+
+        <div class="nle-panel reveal">
+          <div class="nle-topbar mono">
+            <div class="nle-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="nle-title">AGASH_M_MASTER_SEQUENCE_2027.prproj</span>
+            <span class="nle-tc" id="nleTimecode">00:00:12:04</span>
+          </div>
+
+          <div class="nle-ruler mono" aria-hidden="true">
+            <span>00:00</span>
+            <span>00:15</span>
+            <span>00:30</span>
+            <span>00:45</span>
+            <span>01:00</span>
+          </div>
+
+          <div class="nle-tracks" role="tablist" aria-label="Workflow stages">
+            <div class="nle-playhead" id="nlePlayhead" aria-hidden="true"></div>
+
+            <div class="track-row">
+              <span class="track-label mono">V2 · UI</span>
+              <div class="track-lane">
+                <button class="clip active" style="left:0%; width:24%;" data-stage="0" role="tab" aria-selected="true">
+                  <span class="mono">01</span> Brief &amp; Direction
+                </button>
+                <button class="clip clip-muted" style="left:25.5%; width:24%;" data-stage="1" role="tab" aria-selected="false">
+                  <span class="mono">02</span> Wireframe &amp; Assembly
+                </button>
+                <button class="clip" style="left:51%; width:23.5%;" data-stage="2" role="tab" aria-selected="false">
+                  <span class="mono">03</span> Polish &amp; Grade
+                </button>
+                <button class="clip clip-accent" style="left:76%; width:24%;" data-stage="3" role="tab" aria-selected="false">
+                  <span class="mono">04</span> Master &amp; Launch
+                </button>
+              </div>
+            </div>
+
+            <div class="track-row" aria-hidden="true">
+              <span class="track-label mono">V1 · CUT</span>
+              <div class="track-lane">
+                <span class="sub-clip" style="left:0%; width:18%;">MOODBOARD</span>
+                <span class="sub-clip" style="left:19.5%; width:29%;">ROUGH CUT / DESIGN SYSTEM</span>
+                <span class="sub-clip" style="left:50%; width:27%;">MOTION + COLOR LUT</span>
+                <span class="sub-clip" style="left:78.5%; width:21.5%;">FINAL 4K / LIVE</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="nle-detail" id="nleDetail" aria-live="polite">
+            <div class="nle-detail-left">
+              <span class="mono detail-step" id="stageStep">ACT 01 / 04 — 00:00 → 00:15</span>
+              <h3 class="detail-title" id="stageTitle">Brief, Mood &amp; Creative Direction</h3>
+            </div>
+            <p class="detail-desc" id="stageDesc">
+              We clarify the audience, visual references, tone, and conversion or story goals.
+              You receive a crisp creative treatment with typography, pacing, and color direction
+              before a single frame or pixel is committed.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & TOOLKIT -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-portrait reveal">
+          <div class="portrait-frame">
+            <img src="assets/hero-portrait.jpg" alt="AGASH.M portrait in studio" loading="lazy" />
+          </div>
+          <div class="portrait-caption mono">
+            <span>AGASH.M — FOUNDER &amp; CREATOR</span>
+            <span>EST. 2022</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal delay-1">
+          <p class="section-kicker mono">04 / ABOUT</p>
+          <h2 class="about-statement">
+            I obsess over the <em>pause</em> between frames and the <em>breath</em> between pixels.
+          </h2>
+          <p class="about-body">
+            Whether I’m architecting a dark-mode product launch website or dialing in shadows
+            on a 60-second commercial edit, my goal is the same: strip away the noise until
+            only clarity, emotion, and craft remain.
+          </p>
+          <p class="about-body">
+            I partner directly with founders, creative directors, musicians, and modern brands
+            worldwide — handling concept, design, editing, grading, and launch under one roof.
+          </p>
+
+          <div class="toolkit-block">
+            <span class="mono toolkit-label">CORE TOOLKIT</span>
+            <div class="toolkit-chips">
+              <span class="chip">Figma</span>
+              <span class="chip">HTML / CSS / JS</span>
+              <span class="chip">React</span>
+              <span class="chip">Webflow</span>
+              <span class="chip">DaVinci Resolve</span>
+              <span class="chip">Premiere Pro</span>
+              <span class="chip">After Effects</span>
+              <span class="chip">Blender / 3D</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / BOOKING -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-left reveal">
+            <p class="section-kicker mono">05 / INQUIRIES</p>
+            <h2 class="contact-title">
+              Let’s craft something <em>unforgettable.</em>
+            </h2>
+            <p class="contact-lead">
+              Currently booking select web design, video editing, and full campaign projects.
+              Share a quick brief and I’ll respond within 24 hours.
+            </p>
+
+            <div class="email-block">
+              <span class="mono muted email-label">DIRECT MAIL</span>
+              <div class="email-row">
+                <a href="mailto:hello@agashm.studio" class="email-address">hello@agashm.studio</a>
+                <button type="button" class="copy-btn mono" id="copyEmailBtn" data-cursor="Copy">
+                  COPY
+                </button>
+              </div>
+            </div>
+
+            <div class="social-row mono">
+              <a href="https://www.instagram.com/_.akaxx._____/" target="_blank" rel="noopener noreferrer" aria-label="AGASH.M on Instagram (@_.akaxx._____)" data-cursor="Follow">INSTAGRAM ↗</a>
+              <a href="https://behance.net" target="_blank" rel="noopener noreferrer">BEHANCE ↗</a>
+              <a href="https://vimeo.com" target="_blank" rel="noopener noreferrer">VIMEO ↗</a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LINKEDIN ↗</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal delay-1" id="contactForm" novalidate>
+            <div class="form-group">
+              <label class="mono" for="senderName">YOUR NAME</label>
+              <input id="senderName" name="name" type="text" placeholder="Alex Rivera" required />
+            </div>
+
+            <div class="form-group">
+              <label class="mono" for="senderEmail">EMAIL ADDRESS</label>
+              <input id="senderEmail" name="email" type="email" placeholder="alex@brand.com" required />
+            </div>
+
+            <div class="form-group">
+              <span class="mono group-label">PROJECT SCOPE</span>
+              <div class="scope-pills" role="group" aria-label="Project scope">
+                <button type="button" class="scope-pill active" data-value="Web Design">Web Design</button>
+                <button type="button" class="scope-pill" data-value="Video Editing">Video Editing</button>
+                <button type="button" class="scope-pill" data-value="Motion Design">Motion</button>
+                <button type="button" class="scope-pill" data-value="Full Package">Both / Full</button>
+              </div>
+              <input type="hidden" id="projectScope" name="scope" value="Web Design" />
+            </div>
+
+            <div class="form-group">
+              <label class="mono" for="projectBrief">PROJECT DETAILS</label>
+              <textarea id="projectBrief" name="brief" rows="4" placeholder="Tell me about the story, timeline, and goals..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn" data-cursor="Send">
+              <span>Send Brief</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <p class="form-status mono" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MONUMENTAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-wordmark" aria-hidden="true">AGASH<span>.</span>M</div>
+      <div class="footer-bottom mono">
+        <span>© 2027 AGASH.M — WEB DESIGN &amp; VIDEO EDITING</span>
+        <a href="https://www.instagram.com/_.akaxx._____/" target="_blank" rel="noopener noreferrer" class="back-to-top" aria-label="Follow @_.akaxx._____ on Instagram">IG · @_.AKAXX._____ ↗</a>
+        <a href="#top" class="back-to-top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY / PROJECT LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <button class="modal-close mono" id="closeProjectModal" aria-label="Close project view">ESC · CLOSE ✕</button>
+
+      <div class="modal-media-wrap">
+        <img id="modalImage" src="" alt="" class="modal-img" />
+        <div class="modal-player-bar" id="modalPlayerBar">
+          <button type="button" class="player-toggle mono" id="modalPlayBtn" aria-label="Toggle preview playback">PAUSE</button>
+          <div class="player-track" id="modalTrack">
+            <div class="player-progress" id="modalProgress"></div>
+          </div>
+          <span class="mono player-tc" id="modalTimecode">00:00:00</span>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-header-row">
+          <div>
+            <span class="mono modal-kicker" id="modalCategory"></span>
+            <h3 class="modal-title" id="modalTitle"></h3>
+          </div>
+          <span class="mono modal-year" id="modalYear"></span>
+        </div>
+
+        <p class="modal-desc" id="modalDesc"></p>
+
+        <div class="modal-specs mono">
+          <div><span class="spec-key">CLIENT</span><span id="modalClient"></span></div>
+          <div><span class="spec-key">ROLE</span><span id="modalRole"></span></div>
+          <div><span class="spec-key">TOOLS</span><span id="modalTools"></span></div>
+          <div><span class="spec-key">OUTCOME</span><span id="modalOutcome"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTERACTIVE SHOWREEL THEATER MODAL -->
+  <div class="modal-backdrop reel-modal" id="showreelModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="AGASH.M 2027 Showreel">
+    <div class="reel-shell">
+      <div class="reel-topbar mono">
+        <span><i class="rec-dot"></i>AGASH.M — 2027 DIRECTOR’S SHOWREEL</span>
+        <button class="modal-close mono" id="closeShowreelModal" aria-label="Close showreel">CLOSE ✕</button>
+      </div>
+
+      <div class="reel-stage" id="reelStage">
+        <img id="reelFrameImg" src="assets/work-video-1.jpg" alt="Showreel frame preview" class="reel-frame-img is-playing" />
+        <div class="reel-vignette" aria-hidden="true"></div>
+        <div class="reel-caption">
+          <span class="mono" id="reelChapterLabel">01 / COMMERCIAL CUT</span>
+          <h3 id="reelChapterTitle">Midnight Tourer</h3>
+        </div>
+      </div>
+
+      <div class="reel-controls">
+        <button type="button" class="player-toggle mono" id="reelPlayPause">PAUSE</button>
+        <div class="reel-chapters" id="reelChapters">
+          <button type="button" class="reel-chap active" data-index="0">
+            <span class="chap-bar"></span>
+            <span class="mono">01 · Tourer</span>
+          </button>
+          <button type="button" class="reel-chap" data-index="1">
+            <span class="chap-bar"></span>
+            <span class="mono">02 · Kanso UI</span>
+          </button>
+          <button type="button" class="reel-chap" data-index="2">
+            <span class="chap-bar"></span>
+            <span class="mono">03 · Solstice</span>
+          </button>
+          <button type="button" class="reel-chap" data-index="3">
+            <span class="chap-bar"></span>
+            <span class="mono">04 · Refraction</span>
+          </button>
+        </div>
+        <span class="mono reel-tc" id="reelTimecode">00:00:00</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
